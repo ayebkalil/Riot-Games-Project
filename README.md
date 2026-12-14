@@ -164,3 +164,7 @@ Open: `http://127.0.0.1:5173`
 ## Next Priority
 - Replace expired Riot dev key with active key to fully validate live summoner pipeline end-to-end without fallback mode.
 - Add Docker Compose for one-command startup (backend + frontend + MLflow).
+
+## Copyright and permissions
+
+Copyright © 2026 Khalil Ayeb. All rights reserved for my original contributions. [Request written permission](https://github.com/ayebkalil/Riot-Games-Project/issues/new) before reusing my work unless an existing license or applicable law permits it. See the [copyright notice](LICENSE).
